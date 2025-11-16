@@ -19,6 +19,12 @@ On ubuntu:
 
     sudo apt-get install python-requests python-vobject python-lxml
 
+On mac:
+
+    python3 -m venv myenv
+    source myenv/bin/activate
+    pip install requests vobject lxml
+
 Usage
 -----
 
